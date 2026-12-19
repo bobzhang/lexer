@@ -32,6 +32,7 @@ jobs:
         run: moon check --deny-warn
 
       - name: moon info
+        if: matrix.moonbit == 'pre-release'
         run: |
           moon info --target wasm,wasm-gc,js,native
           git diff --exit-code
