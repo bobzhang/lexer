@@ -114,7 +114,7 @@ test "position tracking example" {
 ### Methods
 
 #### Creation
-- `Lexer::new(input : String) -> Lexer` - Create a new lexer with the given input
+- `Lexer::Lexer(input : String) -> Lexer` - Create a new lexer with the given input
 
 #### Character Operations
 - `peek() -> Char?` - Get current character without advancing
